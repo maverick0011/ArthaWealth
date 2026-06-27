@@ -1,0 +1,6 @@
+{
+  "name": "ARTHAWEALTH",
+  "description": "Smart Wealth Management for Visionaries. Clean offline-first symmetric asset tracker, client end-to-end encrypted ledger vaults, and live administrative confirmation workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

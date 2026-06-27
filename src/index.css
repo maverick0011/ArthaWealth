@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom scrollbar matching High Density pure dark palette */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F1F21;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2D2D31;
+}
+
+/* High Density custom visual highlights */
+body {
+  background-color: #0A0A0B !important;
+  color: #EDEDED !important;
+  font-family: var(--font-sans);
+}
+
+/* Secondary Obsidians & Spacings */
+.bg-\[\#111827\] {
+  background-color: #0F0F12 !important;
+}
+
+.bg-slate-900 {
+  background-color: #0A0A0B !important;
+}
+
+.bg-slate-900\/50 {
+  background-color: rgba(10, 10, 11, 0.5) !important;
+}
+
+.bg-slate-900\/80 {
+  background-color: rgba(10, 10, 11, 0.8) !important;
+}
+
+/* Border overrides mapping closely to #1F1F21 */
+.border-gray-800 {
+  border-color: #1F1F21 !important;
+}
+
+.border-gray-850, .border-gray-900 {
+  border-color: #1F1F21 !important;
+}
+
+.border-slate-800 {
+  border-color: #1F1F21 !important;
+}
+
+.border-gray-700 {
+  border-color: #2D2D31 !important;
+}
+
+/* Brand Mint overrides mapping emerald to #00F09E */
+.text-emerald-400 {
+  color: #00F09E !important;
+}
+
+.bg-emerald-500 {
+  background-color: #00F09E !important;
+}
+
+.bg-emerald-600 {
+  background-color: #00F09E !important;
+  color: #0A0A0B !important;
+  font-weight: 700 !important;
+}
+
+.bg-emerald-600:hover {
+  background-color: #00D08A !important;
+}
+
+.hover\:bg-emerald-500:hover {
+  background-color: #00D08A !important;
+  color: #0A0A0B !important;
+}
+
+.text-emerald-300 {
+  color: #99FCE1 !important;
+}
+
+.bg-emerald-500\/10, .bg-[#10b981]/10, .bg-[#00F09E1A] {
+  background-color: rgba(0, 240, 158, 0.1) !important;
+}
+
+.bg-emerald-500\/15, .bg-emerald-500/20 {
+  background-color: rgba(0, 240, 158, 0.15) !important;
+}
+
+.border-emerald-500\/20, .border-emerald-500\/30 {
+  border-color: rgba(0, 240, 158, 0.25) !important;
+}
+
+/* Brand Cool Blue overrides mapping custom indices to #00A3FF */
+.text-[#38bdf8], .text-[#3d8bf8], .text-blue-400 {
+  color: #00A3FF !important;
+}
+
+.bg-[#3d8bf8]/15 {
+  background-color: rgba(0, 163, 255, 0.15) !important;
+}
+
+/* Compliance Gradient Overrides for Progress and Volatility bars */
+.bg-gradient-to-r.from-emerald-500.to-teal-500 {
+  background-image: linear-gradient(to right, #00F09E, #00A3FF) !important;
+}
+
+/* Charts and graphics visual fidelity */
+circle[stroke="#10b981"] {
+  stroke: #00F09E !important;
+}
+
+circle[stroke="#f59e0b"] {
+  stroke: #00A3FF !important;
+}
+
+circle[stroke="#eab308"] {
+  stroke: #FFC000 !important;
+}
+
+/* Light Mode adaptations styling */
+.bg-white {
+  background-color: #FFFFFF !important;
+}
+
+.text-slate-900 {
+  color: #0F172A !important;
+}
